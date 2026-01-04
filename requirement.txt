@@ -1,0 +1,9 @@
+
+---
+
+# 📦 requirements.txt (COPY–PASTE)
+
+```txt
+opencv-python
+mediapipe
+numpy
